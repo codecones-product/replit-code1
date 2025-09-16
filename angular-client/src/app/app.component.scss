@@ -1,0 +1,81 @@
+// Component-specific styles go here
+// Global styles are in src/styles.scss
+
+.sidenav-container {
+  height: 100vh;
+}
+
+.sidenav {
+  width: 240px;
+}
+
+.sidenav-header {
+  background-color: #0079dd;
+  color: white;
+  padding: 16px;
+  
+  .toolbar-icon {
+    margin-right: 8px;
+  }
+}
+
+.main-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  
+  .toolbar-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
+  
+  .toolbar-spacer {
+    flex: 1 1 auto;
+  }
+}
+
+.main-content {
+  padding: 24px;
+  height: calc(100vh - 64px);
+  overflow-y: auto;
+}
+
+.active-nav-item {
+  background-color: rgba(0, 121, 221, 0.1);
+  color: #0079dd;
+  
+  .mat-icon {
+    color: #0079dd;
+  }
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .main-content {
+    padding: 16px;
+  }
+  
+  .sidenav {
+    width: 280px;
+  }
+}
+
+// Dashboard specific styles
+.dashboard-container {
+  background-color: #edf3fb;
+  min-height: 100%;
+}
+
+// Material Design overrides for azure theme
+.mat-mdc-list-item {
+  transition: background-color 0.2s ease;
+  
+  &:hover {
+    background-color: rgba(0, 121, 221, 0.05);
+  }
+}
+
+.mat-toolbar.mat-primary {
+  background-color: #0079dd;
+  color: white;
+}
